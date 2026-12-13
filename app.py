@@ -229,5 +229,5 @@ iface_response = gr.Interface(
 
 # Using tabs to organize the interfaces
 tabs = gr.TabbedInterface([iface_category, iface_sentiment,iface_summary,iface_ner,iface_response], ["Category", "Sentiment"," Summary","NER","Response Generator"], css=custom_css)
-tabs.launch(share=True)
+tabs.launch(server_name="0.0.0.0", server_port=7860)
 
